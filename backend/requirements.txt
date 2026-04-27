@@ -1,0 +1,11 @@
+numpy<2.0
+opencv-python-headless
+flask
+flask-cors
+tf-keras
+deepface
+ultralytics
+openpyxl
+requests
+pillow
+scipy
